@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: fia
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/fia
+    username: postgres
+    password: root
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+      hibernate:
+        ddl-auto: create
